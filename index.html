@@ -3,548 +3,390 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Forge Lift Forklifts | Melbourne's Forklift Specialists</title>
-  <meta name="description" content="Melbourne's trusted forklift specialists. Hire, buy, sell and service all makes and models across Victoria. Fast quotes, certified machines, same-day delivery." />
+  <title>Forge Lift Forklifts | Forklift Hire, Sales &amp; Service Melbourne</title>
+  <meta name="description" content="Melbourne's independent forklift specialists. Hire, buy, sell and service all makes across Victoria. 500+ certified machines, same-day metro delivery, 24/7 breakdown support." />
   <meta property="og:title" content="Forge Lift Forklifts | Melbourne" />
-  <meta property="og:description" content="Hire, buy, sell and service forklifts across Melbourne and Victoria." />
+  <meta property="og:description" content="Hire, buy, sell and service forklifts across Melbourne and Victoria. Same-day delivery, 24/7 support." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://forgelifts.com.au" />
   <link rel="canonical" href="https://forgelifts.com.au" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Barlow+Condensed:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="hero.webp" type="image/webp" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" type="image/png" href="favicon.png" />
 </head>
 <body>
 
-  <!-- TOP BAR -->
-  <div class="topbar">
-    <div class="container topbar-inner">
-      <span>Melbourne's forklift specialists since 2009</span>
-      <div class="topbar-right">
-        <a href="mailto:info@forgelifts.com.au">
-          <svg viewBox="0 0 16 16" fill="none" width="13"><rect x="1" y="3" width="14" height="10" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M1 5.5l7 4.5 7-4.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
-          info@forgelifts.com.au
-        </a>
-        <a href="tel:1300000000">
-          <svg viewBox="0 0 16 16" fill="none" width="13"><path d="M2 3A1.2 1.2 0 013.2 1.8h.6c.4 0 .84.3.97.72l.64 2.14a1 1 0 01-.23.99L4.3 6.56a8.5 8.5 0 004.8 4.8l.9-.9a1 1 0 011-.23l2.14.64c.42.13.72.57.72.97v.6A1.2 1.2 0 0112.66 13.5C6.2 13.5 1 8.3 1 1.84V3z" stroke="currentColor" stroke-width="1.3"/></svg>
-          1300 FOR LIFT
-        </a>
-      </div>
+  <!-- UTILITY BAR -->
+  <div class="util">
+    <div class="container util-inner">
+      <span class="util-left">
+        <svg viewBox="0 0 20 20" fill="none" width="14"><circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.6"/><path d="M10 5.5V10l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        24/7 breakdown line — technicians on call across Victoria
+      </span>
+      <span class="util-right">
+        <a href="mailto:info@forgelifts.com.au">info@forgelifts.com.au</a>
+        <span>Dandenong, VIC</span>
+      </span>
     </div>
   </div>
 
   <!-- NAV -->
   <nav class="nav" id="nav">
     <div class="container nav-inner">
-      <a href="#" class="logo">
-        <picture><source srcset="logo.webp" type="image/webp"><img src="logo.png" alt="Forge Lift Forklifts" class="logo-img" width="88" height="44" /></picture>
+      <a href="#" class="logo" aria-label="Forge Lift Forklifts home">
+        <picture><source srcset="logo.webp" type="image/webp"><img src="logo.png" alt="Forge Lift Forklifts" width="104" height="52" /></picture>
       </a>
-
       <ul class="nav-links">
-        <li><a href="#services">Services</a></li>
+        <li><a href="#services">Hire</a></li>
+        <li><a href="#services">Buy</a></li>
+        <li><a href="#services">Sell</a></li>
+        <li><a href="#services">Service</a></li>
         <li><a href="#fleet">Fleet</a></li>
         <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="blog/how-to-choose-a-forklift.html">Resources</a></li>
       </ul>
-
       <div class="nav-right">
         <a href="tel:1300000000" class="nav-phone">
-          <svg viewBox="0 0 18 18" fill="none" width="15" height="15"><path d="M2 3.5A1.5 1.5 0 013.5 2h.7c.5 0 .95.33 1.1.82l.7 2.4a1.1 1.1 0 01-.26 1.1L4.7 7.3c1.1 2.2 3.2 4.3 5.4 5.4l1.0-1.04a1.1 1.1 0 011.1-.26l2.4.7c.49.15.82.6.82 1.1v.7A1.5 1.5 0 0113.9 15.5C7.3 15.5 2 10.2 2 3.5z" stroke="currentColor" stroke-width="1.5"/></svg>
-          1300 FOR LIFT
+          <span class="nav-phone-ic"><svg viewBox="0 0 18 18" fill="none" width="18"><path d="M2 3.5A1.5 1.5 0 013.5 2h.7c.5 0 .95.33 1.1.82l.7 2.4a1.1 1.1 0 01-.26 1.1L4.7 7.3c1.1 2.2 3.2 4.3 5.4 5.4l1.0-1.04a1.1 1.1 0 011.1-.26l2.4.7c.49.15.82.6.82 1.1v.7A1.5 1.5 0 0113.9 15.5C7.3 15.5 2 10.2 2 3.5z" stroke="currentColor" stroke-width="1.5"/></svg></span>
+          <span class="nav-phone-txt"><small>Call us 24/7</small><strong>1300 FOR LIFT</strong></span>
         </a>
-        <a href="#contact" class="btn-primary nav-cta">Get a Quote</a>
+        <a href="#quote" class="btn btn-primary">Get a Quote</a>
       </div>
-
-      <button class="hamburger" id="hamburger" aria-label="Menu">
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
     <div class="mobile-menu" id="mobileMenu">
       <a href="#services" class="mob-link">Services</a>
       <a href="#fleet" class="mob-link">Fleet</a>
+      <a href="#how" class="mob-link">How it works</a>
       <a href="#about" class="mob-link">About</a>
+      <a href="blog/how-to-choose-a-forklift.html" class="mob-link">Resources</a>
       <a href="#contact" class="mob-link">Contact</a>
-      <a href="tel:1300000000" class="mob-phone">📞 1300 FOR LIFT</a>
-      <a href="#contact" class="btn-primary">Get a Quote</a>
+      <a href="tel:1300000000" class="btn btn-navy">Call 1300 FOR LIFT</a>
+      <a href="#quote" class="btn btn-primary mob-link">Get a Quote</a>
     </div>
   </nav>
 
-  <!-- HERO — Split: Navy left | Photo right -->
-  <section class="hero">
-    <div class="hero-left">
-      <div class="hero-left-inner">
-        <p class="hero-location">Melbourne &amp; Victoria</p>
-        <h1 class="hero-title">
-          Forklift Hire Melbourne —<br />
-          <span class="accent">Reliable, Fast<br />&amp; Affordable</span>
-        </h1>
-        <p class="hero-desc">
-          Melbourne's trusted forklift specialists for hire, purchase, sales and full servicing. Certified machines, same-day delivery, 24/7 breakdown support.
-        </p>
-        <div class="hero-search">
-          <input type="text" placeholder="What equipment do you need?" />
-          <button type="button">
-            <svg viewBox="0 0 18 18" fill="none" width="15"><circle cx="8" cy="8" r="5" stroke="currentColor" stroke-width="2"/><path d="M13 13l2.5 2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            Search
-          </button>
+  <!-- HERO -->
+  <header class="hero">
+    <picture class="hero-bg">
+      <source srcset="hero.webp" type="image/webp" />
+      <img src="hero.jpg" alt="Toyota forklift fleet ready for hire in Melbourne" width="960" height="540" fetchpriority="high" />
+    </picture>
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="hero-tag"><i></i>Melbourne &amp; Victoria · Since 2009</span>
+        <h1>Forklifts on your site.<br /><span>Today.</span></h1>
+        <p class="hero-sub">Hire, buy, sell and service forklifts across Melbourne. 500+ certified machines, same-day metro delivery and 24/7 breakdown support — from one local team that still answers its own phone.</p>
+        <div class="hero-btns">
+          <a href="#quote" class="btn btn-primary btn-lg">Get a Free Quote <svg viewBox="0 0 20 20" fill="none" width="18"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="tel:1300000000" class="btn btn-outline-light btn-lg">Call 1300 FOR LIFT</a>
         </div>
-        <a href="tel:1300000000" class="hero-emergency">
-          <svg viewBox="0 0 18 18" fill="none" width="17"><path d="M2 3.5A1.5 1.5 0 013.5 2h.7c.5 0 .95.33 1.1.82l.7 2.4a1.1 1.1 0 01-.26 1.1L4.7 7.3c1.1 2.2 3.2 4.3 5.4 5.4l1.0-1.04a1.1 1.1 0 011.1-.26l2.4.7c.49.15.82.6.82 1.1v.7A1.5 1.5 0 0113.9 15.5C7.3 15.5 2 10.2 2 3.5z" stroke="currentColor" stroke-width="1.5"/></svg>
-          Call Now For Emergencies
-        </a>
+        <ul class="hero-trust">
+          <li>Certified &amp; insured fleet</li>
+          <li>Same-day delivery</li>
+          <li>All makes serviced</li>
+        </ul>
       </div>
+
+      <form class="qcard" id="quote" data-form="quick">
+        <h2>Quote in 60 seconds</h2>
+        <p class="qcard-sub">Tell us what you need — we reply within the hour.</p>
+        <div class="seg" role="radiogroup" aria-label="Service">
+          <label><input type="radio" name="service" value="Hire" checked /><span>Hire</span></label>
+          <label><input type="radio" name="service" value="Buy" /><span>Buy</span></label>
+          <label><input type="radio" name="service" value="Sell" /><span>Sell</span></label>
+          <label><input type="radio" name="service" value="Service" /><span>Service</span></label>
+        </div>
+        <div class="fg">
+          <label for="q-equip">Equipment</label>
+          <select id="q-equip" name="equipment" required>
+            <option value="" disabled selected>Select forklift type</option>
+            <option>Electric forklift</option>
+            <option>LPG forklift</option>
+            <option>Diesel forklift</option>
+            <option>Reach truck</option>
+            <option>Rough terrain forklift</option>
+            <option>Not sure — advise me</option>
+          </select>
+        </div>
+        <div class="frow">
+          <div class="fg">
+            <label for="q-cap">Capacity</label>
+            <select id="q-cap" name="capacity">
+              <option>Under 2 t</option>
+              <option selected>2 – 3 t</option>
+              <option>3 – 5 t</option>
+              <option>5 t +</option>
+              <option>Not sure</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label for="q-dur">Duration</label>
+            <select id="q-dur" name="duration">
+              <option>1 day</option>
+              <option selected>1 week</option>
+              <option>1 month</option>
+              <option>Long term</option>
+              <option>N/A</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg">
+          <label for="q-sub">Site suburb or postcode</label>
+          <input id="q-sub" name="suburb" type="text" placeholder="e.g. Dandenong 3175" />
+        </div>
+        <div class="fg">
+          <label for="q-phone">Mobile *</label>
+          <input id="q-phone" name="phone" type="tel" placeholder="04XX XXX XXX" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full btn-lg">Get My Quote <svg viewBox="0 0 20 20" fill="none" width="18"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <p class="form-note">No obligation. Urgent? Call <a href="tel:1300000000">1300 FOR LIFT</a>.</p>
+      </form>
     </div>
-    <div class="hero-right">
-      <picture>
-        <source srcset="hero.webp" type="image/webp" />
-        <img
-          src="hero.jpg"
-          alt="Toyota forklift fleet — hire and purchase Melbourne"
-          width="960"
-          height="540"
-          loading="eager"
-          fetchpriority="high"
-        />
-      </picture>
+  </header>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container stats-row">
+      <div class="stat"><strong>500+</strong><span>Machines in our fleet</span></div>
+      <div class="stat"><strong>15+ yrs</strong><span>Melbourne industry experience</span></div>
+      <div class="stat"><strong>Same day</strong><span>Metro delivery, order by noon</span></div>
+      <div class="stat"><strong>24/7</strong><span>Breakdown &amp; emergency support</span></div>
     </div>
   </section>
 
-  <!-- STATS STRIP -->
-  <div class="stats-strip">
-    <div class="stats-row">
-      <div class="stat-item">
-        <strong><span class="count" data-target="500">0</span>+</strong>
-        <span>Units in Fleet</span>
-      </div>
-      <div class="stat-item">
-        <strong><span class="count" data-target="15">0</span>+ Years</strong>
-        <span>Industry Experience</span>
-      </div>
-      <div class="stat-item">
-        <strong><span class="count" data-target="98">0</span>%</strong>
-        <span>Client Satisfaction</span>
-      </div>
-      <div class="stat-item">
-        <strong>24 / 7</strong>
-        <span>Breakdown Support</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- TICKER -->
-  <div class="ticker">
-    <div class="ticker-track">
-      <span>Forklift Hire</span><i>—</i>
-      <span>Buy</span><i>—</i>
-      <span>Sell</span><i>—</i>
-      <span>Service &amp; Repair</span><i>—</i>
-      <span>Electric Forklifts</span><i>—</i>
-      <span>LPG Forklifts</span><i>—</i>
-      <span>Diesel Forklifts</span><i>—</i>
-      <span>Reach Trucks</span><i>—</i>
-      <span>Rough Terrain</span><i>—</i>
-      <span>Same-Day Melbourne Delivery</span><i>—</i>
-      <span>Forklift Hire</span><i>—</i>
-      <span>Buy</span><i>—</i>
-      <span>Sell</span><i>—</i>
-      <span>Service &amp; Repair</span><i>—</i>
-      <span>Electric Forklifts</span><i>—</i>
-      <span>LPG Forklifts</span><i>—</i>
-      <span>Diesel Forklifts</span><i>—</i>
-      <span>Reach Trucks</span><i>—</i>
-      <span>Rough Terrain</span><i>—</i>
-      <span>Same-Day Melbourne Delivery</span><i>—</i>
-    </div>
-  </div>
-
   <!-- SERVICES -->
-  <section class="services" id="services">
+  <section class="section" id="services">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="section-label">Our Services</span>
-        <h2>Everything forklift, under one roof.</h2>
-        <p>Hire, buy, sell or service — we handle every aspect of your forklift requirements across Melbourne and Victoria.</p>
+      <div class="shead reveal">
+        <div>
+          <span class="label">What we do</span>
+          <h2>Everything forklift,<br />under one roof.</h2>
+        </div>
+        <p>Hire, buy, sell or service — one call covers every forklift need across Melbourne and regional Victoria.</p>
       </div>
-      <div class="services-grid">
-
-        <article class="svc reveal" data-delay="0">
-          <div class="svc-img">
-            <img src="https://images.pexels.com/photos/18699604/pexels-photo-18699604.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop&fm=webp" alt="Forklift hire — truck loading" loading="lazy" />
-          </div>
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <div class="svc-img"><img src="https://images.pexels.com/photos/18699604/pexels-photo-18699604.jpeg?auto=compress&cs=tinysrgb&w=700&h=480&fit=crop&fm=webp" alt="Forklift hire — loading a truck" loading="lazy" /></div>
           <div class="svc-body">
             <span class="svc-num">01</span>
             <h3>Forklift Hire</h3>
-            <p>Daily, weekly or long-term rental. Delivered to your Melbourne site — same day if you need it.</p>
-            <ul>
-              <li>Same-day metro delivery</li>
-              <li>Flexible rental periods</li>
-              <li>Full insurance &amp; compliance</li>
-            </ul>
-            <a href="#contact" class="svc-link">Enquire about rental</a>
+            <p>Daily, weekly or long-term rental delivered to your site — same day across Melbourne metro.</p>
+            <a href="#quote" class="arrow-link">Enquire about hire</a>
           </div>
         </article>
-
         <article class="svc reveal" data-delay="80">
-          <div class="svc-img">
-            <img src="https://images.pexels.com/photos/29491402/pexels-photo-29491402.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop&fm=webp" alt="Buy a forklift — electric forklift" loading="lazy" />
-          </div>
+          <div class="svc-img"><img src="https://images.pexels.com/photos/29491402/pexels-photo-29491402.jpeg?auto=compress&cs=tinysrgb&w=700&h=480&fit=crop&fm=webp" alt="Buy a forklift — electric forklift" loading="lazy" /></div>
           <div class="svc-body">
             <span class="svc-num">02</span>
             <h3>Buy a Forklift</h3>
-            <p>New and certified pre-owned machines across all makes. Every unit inspected and ready to work.</p>
-            <ul>
-              <li>New &amp; used stock on hand</li>
-              <li>Finance options available</li>
-              <li>Full service history provided</li>
-            </ul>
-            <a href="#contact" class="svc-link">Browse current stock</a>
+            <p>New and certified pre-owned machines across all major makes, with finance options and full service history.</p>
+            <a href="#contact" class="arrow-link">Browse stock</a>
           </div>
         </article>
-
         <article class="svc reveal" data-delay="160">
-          <div class="svc-img">
-            <img src="https://images.pexels.com/photos/14688876/pexels-photo-14688876.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop&fm=webp" alt="Sell your forklift — forklift in warehouse" loading="lazy" />
-          </div>
+          <div class="svc-img"><img src="https://images.pexels.com/photos/14688876/pexels-photo-14688876.jpeg?auto=compress&cs=tinysrgb&w=700&h=480&fit=crop&fm=webp" alt="Sell your forklift — forklift in warehouse" loading="lazy" /></div>
           <div class="svc-body">
             <span class="svc-num">03</span>
             <h3>Sell Your Forklift</h3>
-            <p>Upgrading or downsizing? Free on-site valuation and fast cash payment for any make or age.</p>
-            <ul>
-              <li>Free on-site appraisal</li>
-              <li>Fast cash settlement</li>
-              <li>We collect from your site</li>
-            </ul>
-            <a href="#contact" class="svc-link">Get a valuation</a>
+            <p>Free on-site valuation and fast settlement for any make or age. We collect from your site.</p>
+            <a href="#contact" class="arrow-link">Get a valuation</a>
           </div>
         </article>
-
         <article class="svc reveal" data-delay="240">
-          <div class="svc-img">
-            <img src="https://images.pexels.com/photos/18812418/pexels-photo-18812418.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop&fm=webp" alt="Forklift service and repair" loading="lazy" />
-          </div>
+          <div class="svc-img"><img src="https://images.pexels.com/photos/18812418/pexels-photo-18812418.jpeg?auto=compress&cs=tinysrgb&w=700&h=480&fit=crop&fm=webp" alt="Forklift service and repair" loading="lazy" /></div>
           <div class="svc-body">
             <span class="svc-num">04</span>
             <h3>Service &amp; Repair</h3>
-            <p>Scheduled maintenance, compliance checks and 24hr emergency breakdown response statewide.</p>
-            <ul>
-              <li>OHSW compliance inspections</li>
-              <li>Mobile workshop fleet</li>
-              <li>24/7 emergency response</li>
-            </ul>
-            <a href="#contact" class="svc-link">Book a service</a>
+            <p>Scheduled maintenance, compliance inspections and a 24/7 mobile workshop fleet statewide.</p>
+            <a href="#contact" class="arrow-link">Book a service</a>
           </div>
         </article>
-
       </div>
     </div>
   </section>
 
   <!-- FLEET -->
-  <section class="fleet" id="fleet">
+  <section class="section section-light" id="fleet">
     <div class="container">
-      <div class="fleet-head reveal">
+      <div class="shead reveal">
         <div>
-          <span class="section-label">Our Fleet</span>
+          <span class="label">Our fleet</span>
           <h2>500+ machines.<br />One call away.</h2>
         </div>
-        <p>Electric, LPG, diesel, reach trucks or rough terrain — we carry what your site needs, certified and ready to go.</p>
+        <p>Electric, LPG, diesel, reach trucks and rough terrain — certified, serviced and ready to roll.</p>
       </div>
-
-      <div class="fleet-tabs reveal">
-        <button class="ftab active" data-tab="electric">Electric</button>
-        <button class="ftab" data-tab="lpg">LPG</button>
-        <button class="ftab" data-tab="diesel">Diesel</button>
-        <button class="ftab" data-tab="reach">Reach Trucks</button>
-        <button class="ftab" data-tab="rough">Rough Terrain</button>
+      <div class="fleet-grid">
+        <article class="fcard reveal">
+          <div class="fcard-img"><img src="https://images.pexels.com/photos/29864287/pexels-photo-29864287.jpeg?auto=compress&cs=tinysrgb&w=600&h=440&fit=crop&fm=webp" alt="Electric forklift in warehouse" loading="lazy" /><span class="badge">Electric</span></div>
+          <div class="fcard-body">
+            <h3>Electric Forklifts</h3>
+            <dl><div><dt>Capacity</dt><dd>1 – 5 t</dd></div><div><dt>Lift height</dt><dd>Up to 9 m</dd></div><div><dt>Best for</dt><dd>Warehouses</dd></div></dl>
+            <a href="#quote" class="arrow-link">Hire or buy</a>
+          </div>
+        </article>
+        <article class="fcard reveal" data-delay="60">
+          <div class="fcard-img"><img src="https://images.pexels.com/photos/1267329/pexels-photo-1267329.jpeg?auto=compress&cs=tinysrgb&w=600&h=440&fit=crop&fm=webp" alt="LPG forklift in warehouse" loading="lazy" /><span class="badge">LPG</span></div>
+          <div class="fcard-body">
+            <h3>LPG Forklifts</h3>
+            <dl><div><dt>Capacity</dt><dd>1.5 – 7 t</dd></div><div><dt>Lift height</dt><dd>Up to 7 m</dd></div><div><dt>Best for</dt><dd>Multi-shift</dd></div></dl>
+            <a href="#quote" class="arrow-link">Hire or buy</a>
+          </div>
+        </article>
+        <article class="fcard reveal" data-delay="120">
+          <div class="fcard-img"><img src="https://images.pexels.com/photos/12069494/pexels-photo-12069494.jpeg?auto=compress&cs=tinysrgb&w=600&h=440&fit=crop&fm=webp" alt="Diesel forklift at industrial site" loading="lazy" /><span class="badge">Diesel</span></div>
+          <div class="fcard-body">
+            <h3>Diesel Forklifts</h3>
+            <dl><div><dt>Capacity</dt><dd>2 – 25 t</dd></div><div><dt>Lift height</dt><dd>Up to 8 m</dd></div><div><dt>Best for</dt><dd>Heavy outdoor</dd></div></dl>
+            <a href="#quote" class="arrow-link">Hire or buy</a>
+          </div>
+        </article>
+        <article class="fcard reveal" data-delay="180">
+          <div class="fcard-img"><img src="https://images.pexels.com/photos/36781726/pexels-photo-36781726.jpeg?auto=compress&cs=tinysrgb&w=600&h=440&fit=crop&fm=webp" alt="Reach truck in high-rack warehouse" loading="lazy" /><span class="badge">Reach</span></div>
+          <div class="fcard-body">
+            <h3>Reach Trucks</h3>
+            <dl><div><dt>Capacity</dt><dd>1 – 2.5 t</dd></div><div><dt>Lift height</dt><dd>Up to 12 m</dd></div><div><dt>Best for</dt><dd>High racking</dd></div></dl>
+            <a href="#quote" class="arrow-link">Hire or buy</a>
+          </div>
+        </article>
+        <article class="fcard reveal" data-delay="240">
+          <div class="fcard-img"><img src="https://images.pexels.com/photos/35383435/pexels-photo-35383435.jpeg?auto=compress&cs=tinysrgb&w=600&h=440&fit=crop&fm=webp" alt="Rough terrain forklift on construction site" loading="lazy" /><span class="badge">Rough Terrain</span></div>
+          <div class="fcard-body">
+            <h3>Rough Terrain</h3>
+            <dl><div><dt>Capacity</dt><dd>2 – 10 t</dd></div><div><dt>Lift height</dt><dd>Up to 6 m</dd></div><div><dt>Best for</dt><dd>Building sites</dd></div></dl>
+            <a href="#quote" class="arrow-link">Hire or buy</a>
+          </div>
+        </article>
       </div>
-
-      <div class="fleet-panels">
-
-        <div class="fpanel active" data-panel="electric">
-          <div class="fpanel-grid">
-            <div class="fpanel-img">
-              <img src="https://images.pexels.com/photos/29864287/pexels-photo-29864287.jpeg?auto=compress&cs=tinysrgb&w=900&h=640&fit=crop&fm=webp" alt="Electric forklift in warehouse" loading="lazy" />
-              <span class="fpanel-badge">Electric</span>
-            </div>
-            <div class="fpanel-info">
-              <h3>Electric Forklifts</h3>
-              <p>Zero emissions, low noise, lower running costs. The standard for warehouses, cold storage and food-grade environments. Easy overnight charging, no exhaust fumes.</p>
-              <table class="specs-table">
-                <tr><td>Capacity</td><td>1 – 5 tonne</td></tr>
-                <tr><td>Lift Height</td><td>Up to 9 m</td></tr>
-                <tr><td>Environment</td><td>Indoor / Outdoor</td></tr>
-                <tr><td>Power Source</td><td>Li-Ion or Lead Acid</td></tr>
-                <tr><td>Hire / Purchase</td><td>Both available</td></tr>
-              </table>
-              <a href="#contact" class="btn-primary">Enquire About Electric</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="fpanel" data-panel="lpg">
-          <div class="fpanel-grid">
-            <div class="fpanel-img">
-              <img src="https://images.pexels.com/photos/1267329/pexels-photo-1267329.jpeg?auto=compress&cs=tinysrgb&w=900&h=640&fit=crop&fm=webp" alt="LPG yellow forklift in warehouse" loading="lazy" />
-              <span class="fpanel-badge">LPG</span>
-            </div>
-            <div class="fpanel-info">
-              <h3>LPG Forklifts</h3>
-              <p>The all-rounder. Fast cylinder swap means no shift downtime — perfect for mixed indoor/outdoor and multi-shift operations where charging windows aren't possible.</p>
-              <table class="specs-table">
-                <tr><td>Capacity</td><td>1.5 – 7 tonne</td></tr>
-                <tr><td>Lift Height</td><td>Up to 7 m</td></tr>
-                <tr><td>Environment</td><td>Indoor / Outdoor</td></tr>
-                <tr><td>Power Source</td><td>LPG Gas Cylinder</td></tr>
-                <tr><td>Hire / Purchase</td><td>Both available</td></tr>
-              </table>
-              <a href="#contact" class="btn-primary">Enquire About LPG</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="fpanel" data-panel="diesel">
-          <div class="fpanel-grid">
-            <div class="fpanel-img">
-              <img src="https://images.pexels.com/photos/12069494/pexels-photo-12069494.jpeg?auto=compress&cs=tinysrgb&w=900&h=640&fit=crop&fm=webp" alt="Diesel forklift at industrial site" loading="lazy" />
-              <span class="fpanel-badge">Diesel</span>
-            </div>
-            <div class="fpanel-info">
-              <h3>Diesel Forklifts</h3>
-              <p>Maximum torque and capacity for demanding outdoor sites — construction, ports and heavy industry. Built for applications where LPG or electric simply won't do.</p>
-              <table class="specs-table">
-                <tr><td>Capacity</td><td>2 – 25 tonne</td></tr>
-                <tr><td>Lift Height</td><td>Up to 8 m</td></tr>
-                <tr><td>Environment</td><td>Outdoor / Hardstand</td></tr>
-                <tr><td>Power Source</td><td>Diesel</td></tr>
-                <tr><td>Hire / Purchase</td><td>Both available</td></tr>
-              </table>
-              <a href="#contact" class="btn-primary">Enquire About Diesel</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="fpanel" data-panel="reach">
-          <div class="fpanel-grid">
-            <div class="fpanel-img">
-              <img src="https://images.pexels.com/photos/36781726/pexels-photo-36781726.jpeg?auto=compress&cs=tinysrgb&w=900&h=640&fit=crop&fm=webp" alt="Reach truck in warehouse" loading="lazy" />
-              <span class="fpanel-badge">Reach Trucks</span>
-            </div>
-            <div class="fpanel-info">
-              <h3>Reach Trucks</h3>
-              <p>Purpose-built for high-rack, narrow-aisle warehouses. Extend deep into racking with precision up to 12 metres — the right tool for maximising storage density.</p>
-              <table class="specs-table">
-                <tr><td>Capacity</td><td>1 – 2.5 tonne</td></tr>
-                <tr><td>Lift Height</td><td>Up to 12 m</td></tr>
-                <tr><td>Environment</td><td>Indoor Warehouse</td></tr>
-                <tr><td>Power Source</td><td>Electric</td></tr>
-                <tr><td>Hire / Purchase</td><td>Both available</td></tr>
-              </table>
-              <a href="#contact" class="btn-primary">Enquire About Reach Trucks</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="fpanel" data-panel="rough">
-          <div class="fpanel-grid">
-            <div class="fpanel-img">
-              <img src="https://images.pexels.com/photos/35383435/pexels-photo-35383435.jpeg?auto=compress&cs=tinysrgb&w=900&h=640&fit=crop&fm=webp" alt="Rough terrain forklift construction site" loading="lazy" />
-              <span class="fpanel-badge">Rough Terrain</span>
-            </div>
-            <div class="fpanel-info">
-              <h3>Rough Terrain Forklifts</h3>
-              <p>Pneumatic tyres, high clearance and diesel power for construction sites, farms and uneven ground. Handles any surface a standard machine can't touch.</p>
-              <table class="specs-table">
-                <tr><td>Capacity</td><td>2 – 10 tonne</td></tr>
-                <tr><td>Lift Height</td><td>Up to 6 m</td></tr>
-                <tr><td>Environment</td><td>Outdoor / Uneven Ground</td></tr>
-                <tr><td>Power Source</td><td>Diesel / LPG</td></tr>
-                <tr><td>Hire / Purchase</td><td>Both available</td></tr>
-              </table>
-              <a href="#contact" class="btn-primary">Enquire About Rough Terrain</a>
-            </div>
-          </div>
-        </div>
-
+      <div class="fleet-foot reveal">
+        <p>Need something specific? Container handlers, order pickers, pallet jacks and attachments also available.</p>
+        <a href="#contact" class="btn btn-outline-dark">Ask about availability</a>
       </div>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="about" id="about">
-    <div class="about-img-col">
-      <img src="https://images.pexels.com/photos/16243256/pexels-photo-16243256.jpeg?auto=compress&cs=tinysrgb&w=1000&h=1100&fit=crop&fm=webp" alt="Forge Lift — Melbourne forklift operations" loading="lazy" />
+  <!-- WHY -->
+  <section class="why" id="about">
+    <div class="why-img">
+      <img src="https://images.pexels.com/photos/16243256/pexels-photo-16243256.jpeg?auto=compress&cs=tinysrgb&w=1000&h=1100&fit=crop&fm=webp" alt="Forge Lift forklift operations in Melbourne" loading="lazy" />
+      <div class="est"><small>Est.</small><strong>2009</strong><span>Dandenong, VIC</span></div>
     </div>
-    <div class="about-content-col">
-      <div class="about-content">
-        <span class="section-label reveal">About Forge Lift</span>
-        <h2 class="reveal">Melbourne's forklift<br />specialists since 2009.</h2>
-        <p class="reveal">We started in Dandenong with a small yard and a reputation for doing what we said. That hasn't changed. Today we operate one of Victoria's largest independent forklift fleets — and we still pick up the phone ourselves.</p>
-        <div class="about-points reveal">
-          <div class="ap">
-            <span class="ap-label">Same-Day Delivery</span>
-            <p>Call before noon and we'll have a machine on your site before end of day, anywhere across Melbourne metro.</p>
-          </div>
-          <div class="ap">
-            <span class="ap-label">Fully Certified Fleet</span>
-            <p>Every unit is serviced, safety-inspected and compliant before it leaves our yard. No exceptions, no shortcuts.</p>
-          </div>
-          <div class="ap">
-            <span class="ap-label">24/7 Breakdown Support</span>
-            <p>Our mobile workshop technicians are on call around the clock. Breakdowns happen — we make sure they don't stop you.</p>
-          </div>
-          <div class="ap">
-            <span class="ap-label">Flexible Terms</span>
-            <p>Daily, weekly, monthly or long-term. We structure rental and purchase arrangements around your operation, not ours.</p>
-          </div>
+    <div class="why-content">
+      <span class="label reveal">Why Forge Lift</span>
+      <h2 class="reveal">Local, independent<br />&amp; on call.</h2>
+      <p class="why-lead reveal">We started with a small yard in Dandenong and a reputation for doing what we said. Today we run one of Victoria's largest independent fleets — and we still pick up the phone ourselves.</p>
+      <div class="why-grid reveal">
+        <div class="wp"><span class="wp-ic"></span><div><h4>Same-day delivery</h4><p>Call before noon and it's on site by end of day, anywhere in metro Melbourne.</p></div></div>
+        <div class="wp"><span class="wp-ic"></span><div><h4>Certified every time</h4><p>Every unit is serviced and safety-inspected before it leaves our yard.</p></div></div>
+        <div class="wp"><span class="wp-ic"></span><div><h4>24/7 breakdown cover</h4><p>Mobile workshop technicians on call around the clock, statewide.</p></div></div>
+        <div class="wp"><span class="wp-ic"></span><div><h4>Terms that fit you</h4><p>Daily to long-term hire, or purchase with finance — built around your operation.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section-dark" id="how">
+    <div class="container">
+      <div class="shead reveal">
+        <div>
+          <span class="label">How it works</span>
+          <h2>From call to<br />on-site in hours.</h2>
         </div>
+        <p>No forms to chase and no waiting on call-backs. Three steps and you're lifting.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><span class="step-n">01</span><h3>Tell us the job</h3><p>Call or send a quick quote: load, lift height, site and how long you need it.</p></div>
+        <div class="step reveal" data-delay="100"><span class="step-n">02</span><h3>Quote within the hour</h3><p>We match the right machine and send a clear, all-inclusive price.</p></div>
+        <div class="step reveal" data-delay="200"><span class="step-n">03</span><h3>On site, same day</h3><p>Delivered, inducted and ready to work — with 24/7 support for the whole hire.</p></div>
+      </div>
+      <div class="how-cta reveal">
+        <a href="#quote" class="btn btn-primary btn-lg">Start a Quote <svg viewBox="0 0 20 20" fill="none" width="18"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="tel:1300000000" class="btn btn-outline-light btn-lg">Call 1300 FOR LIFT</a>
       </div>
     </div>
   </section>
 
   <!-- TESTIMONIALS -->
-  <section class="testi">
+  <section class="section section-light testi">
     <div class="container">
-      <div class="section-head reveal" style="text-align:center">
-        <span class="section-label">Client Reviews</span>
-        <h2>What our clients say.</h2>
+      <div class="shead shead-center reveal">
+        <span class="label">Client reviews</span>
+        <h2>Trusted on the floor.</h2>
       </div>
       <div class="testi-grid">
-        <div class="tc reveal" data-delay="0">
-          <div class="tc-stars">★★★★★</div>
-          <blockquote>"Forge Lift had a machine on our site within four hours of my call. Exactly what we needed, perfectly maintained. They'll be our exclusive supplier going forward."</blockquote>
-          <div class="tc-author">
-            <div class="tc-av">JR</div>
-            <div>
-              <strong>James Robertson</strong>
-              <span>Operations Manager — Port of Melbourne</span>
-            </div>
-          </div>
-        </div>
-        <div class="tc reveal" data-delay="100">
-          <div class="tc-stars">★★★★★</div>
-          <blockquote>"Three years of rentals and not a single machine down mid-shift. Their maintenance team is the most reliable we've worked with. Wouldn't look elsewhere."</blockquote>
-          <div class="tc-author">
-            <div class="tc-av">SK</div>
-            <div>
-              <strong>Sarah Kowalski</strong>
-              <span>Warehouse Director — Somerton Distribution</span>
-            </div>
-          </div>
-        </div>
-        <div class="tc reveal" data-delay="200">
-          <div class="tc-stars">★★★★★</div>
-          <blockquote>"Sold two old diesel units and bought a new electric on their finance deal. Fast valuation, fair price, on-time delivery. Smooth from start to finish."</blockquote>
-          <div class="tc-author">
-            <div class="tc-av">MT</div>
-            <div>
-              <strong>Mike Tran</strong>
-              <span>Director — Dandenong Logistics</span>
-            </div>
-          </div>
-        </div>
+        <figure class="tc reveal">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>“Forge Lift had a machine on our site within four hours of my call. Exactly what we needed, perfectly maintained.”</blockquote>
+          <figcaption><span class="av">JR</span><span><strong>James Robertson</strong><small>Operations Manager — Port of Melbourne</small></span></figcaption>
+        </figure>
+        <figure class="tc reveal" data-delay="100">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>“Three years of rentals and not a single machine down mid-shift. The most reliable maintenance team we've worked with.”</blockquote>
+          <figcaption><span class="av">SK</span><span><strong>Sarah Kowalski</strong><small>Warehouse Director — Somerton Distribution</small></span></figcaption>
+        </figure>
+        <figure class="tc reveal" data-delay="200">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>“Sold two old diesels and bought a new electric on their finance deal. Fair price, on-time delivery, smooth start to finish.”</blockquote>
+          <figcaption><span class="av">MT</span><span><strong>Mike Tran</strong><small>Director — Dandenong Logistics</small></span></figcaption>
+        </figure>
+      </div>
+      <div class="brands reveal">
+        <p>All makes supplied &amp; serviced</p>
+        <ul><li>Toyota</li><li>Crown</li><li>Linde</li><li>Hyster</li><li>Yale</li><li>Mitsubishi</li><li>Jungheinrich</li><li>Komatsu</li></ul>
       </div>
     </div>
   </section>
-
-  <!-- BRANDS -->
-  <section class="brands">
-    <div class="container">
-      <p class="brands-label reveal">Brands We Service &amp; Supply</p>
-      <div class="brands-strip reveal">
-        <div class="brand-logo">
-          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Toyota_material_handling_logo.svg?width=280" alt="Toyota Material Handling" loading="lazy" />
-        </div>
-        <div class="brand-logo">
-          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Crown_Equipment_Corporation_logo.svg?width=280" alt="Crown Equipment" loading="lazy" />
-        </div>
-        <div class="brand-logo">
-          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Linde_MH_Logo_RGB.svg?width=240" alt="Linde Material Handling" loading="lazy" />
-        </div>
-        <div class="brand-logo">
-          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hyster-Yale.svg?width=240" alt="Hyster" loading="lazy" />
-        </div>
-        <div class="brand-logo">
-          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Yale_logo.png?width=200" alt="Yale" loading="lazy" />
-        </div>
-        <div class="brand-logo">
-          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mitsubishi_Logisnext_company_logo.svg?width=280" alt="Mitsubishi Forklift" loading="lazy" />
-        </div>
-        <div class="brand-logo">
-          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jungheinrich-Logo.svg?width=280" alt="Jungheinrich" loading="lazy" />
-        </div>
-        <div class="brand-logo">
-          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Komatsu_company_logos.svg?width=240" alt="Komatsu" loading="lazy" />
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA BANNER -->
-  <div class="cta-banner">
-    <div class="container cta-inner">
-      <div>
-        <h3>Need a forklift today?</h3>
-        <p>Same-day delivery available across Melbourne metro. Call now for immediate availability.</p>
-      </div>
-      <a href="tel:1300000000" class="btn-outline-white btn-lg">📞 &nbsp;1300 FOR LIFT</a>
-    </div>
-  </div>
 
   <!-- CONTACT -->
   <section class="contact" id="contact">
-    <div class="container contact-wrap" style="max-width:100%;padding:0;">
-      <div class="contact-left reveal">
-        <span class="section-label">Get in Touch</span>
-        <h2>Ready to get started?</h2>
-        <p>Fill in the form and we'll be back to you within the hour. For urgent requirements, call us direct.</p>
-        <div class="cinfo">
-          <a href="tel:1300000000" class="ci">
-            <svg viewBox="0 0 20 20" fill="none" width="18"><path d="M2 3.5A1.5 1.5 0 013.5 2h.9c.56 0 1.05.37 1.21.9l.8 2.67a1.25 1.25 0 01-.29 1.24L5 8c1.21 2.43 3.57 4.79 6 6l1.19-1.12a1.25 1.25 0 011.24-.29l2.67.8c.53.16.9.65.9 1.21v.9A1.5 1.5 0 0115.5 18C8.044 18 2 11.956 2 4.5V3.5z" stroke="currentColor" stroke-width="1.5"/></svg>
-            <div><span>Phone</span><strong>1300 FOR LIFT</strong></div>
-          </a>
-          <a href="mailto:info@forgelifts.com.au" class="ci">
-            <svg viewBox="0 0 20 20" fill="none" width="18"><rect x="2" y="4" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M2 7l8 5 8-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-            <div><span>Email</span><strong>info@forgelifts.com.au</strong></div>
-          </a>
-          <div class="ci">
-            <svg viewBox="0 0 20 20" fill="none" width="18"><path d="M10 2C7.24 2 5 4.24 5 7c0 4.375 5 11 5 11s5-6.625 5-11c0-2.76-2.24-5-5-5z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="7" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
-            <div><span>Coverage</span><strong>All Melbourne &amp; Victoria</strong></div>
-          </div>
+    <div class="container contact-inner">
+      <div class="contact-info reveal">
+        <span class="label">Get in touch</span>
+        <h2>Need a forklift<br />today?</h2>
+        <p>Send the form and we'll be back within the hour. For breakdowns or same-day hire, call direct — we answer 24/7.</p>
+        <a href="tel:1300000000" class="big-call">
+          <span class="big-call-ic"><svg viewBox="0 0 18 18" fill="none" width="24"><path d="M2 3.5A1.5 1.5 0 013.5 2h.7c.5 0 .95.33 1.1.82l.7 2.4a1.1 1.1 0 01-.26 1.1L4.7 7.3c1.1 2.2 3.2 4.3 5.4 5.4l1.0-1.04a1.1 1.1 0 011.1-.26l2.4.7c.49.15.82.6.82 1.1v.7A1.5 1.5 0 0113.9 15.5C7.3 15.5 2 10.2 2 3.5z" stroke="currentColor" stroke-width="1.5"/></svg></span>
+          <span><small>Call now — 24/7</small><strong>1300 FOR LIFT</strong></span>
+        </a>
+        <ul class="cinfo">
+          <li><span>Email</span><a href="mailto:info@forgelifts.com.au">info@forgelifts.com.au</a></li>
+          <li><span>Coverage</span><strong>All of Melbourne &amp; regional Victoria</strong></li>
+        </ul>
+      </div>
+      <form class="qform reveal" id="quoteForm" data-form="full" data-delay="100">
+        <h3>Free quote request</h3>
+        <div class="frow">
+          <div class="fg"><label for="name">Name *</label><input type="text" id="name" name="name" placeholder="John Smith" required /></div>
+          <div class="fg"><label for="company">Company</label><input type="text" id="company" name="company" placeholder="Acme Logistics" /></div>
         </div>
-      </div>
-
-      <div class="contact-right reveal" data-delay="100">
-        <form class="qform" id="quoteForm">
-          <h3>Free Quote Request</h3>
-          <div class="frow">
-            <div class="fg"><label for="name">Name *</label><input type="text" id="name" name="name" placeholder="John Smith" required /></div>
-            <div class="fg"><label for="company">Company</label><input type="text" id="company" name="company" placeholder="Acme Logistics" /></div>
-          </div>
-          <div class="frow">
-            <div class="fg"><label for="phone">Phone *</label><input type="tel" id="phone" name="phone" placeholder="04XX XXX XXX" required /></div>
-            <div class="fg"><label for="email">Email *</label><input type="email" id="email" name="email" placeholder="john@company.com.au" required /></div>
-          </div>
-          <div class="fg">
-            <label for="service">Service Required *</label>
-            <select id="service" name="service" required>
-              <option value="" disabled selected>Select a service...</option>
-              <option>Forklift Hire / Rental</option>
-              <option>Buy a Forklift</option>
-              <option>Sell My Forklift</option>
-              <option>Servicing / Maintenance</option>
-              <option>Other Enquiry</option>
-            </select>
-          </div>
-          <div class="fg">
-            <label for="message">Details</label>
-            <textarea id="message" name="message" rows="3" placeholder="Machine type, capacity, duration, site location..."></textarea>
-          </div>
-          <button type="submit" class="btn-primary btn-full btn-lg">Send Enquiry</button>
-          <p class="form-note">We typically respond within 1 hour during business hours.</p>
-        </form>
-      </div>
+        <div class="frow">
+          <div class="fg"><label for="phone">Phone *</label><input type="tel" id="phone" name="phone" placeholder="04XX XXX XXX" required /></div>
+          <div class="fg"><label for="email">Email *</label><input type="email" id="email" name="email" placeholder="john@company.com.au" required /></div>
+        </div>
+        <div class="fg">
+          <label for="service">Service required *</label>
+          <select id="service" name="service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option>Forklift Hire / Rental</option>
+            <option>Buy a Forklift</option>
+            <option>Sell My Forklift</option>
+            <option>Servicing / Maintenance</option>
+            <option>Other Enquiry</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label for="message">Details</label>
+          <textarea id="message" name="message" rows="4" placeholder="Machine type, capacity, duration, site location…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full btn-lg">Send Enquiry</button>
+        <p class="form-note">We typically respond within 1 hour during business hours.</p>
+      </form>
     </div>
   </section>
 
@@ -553,47 +395,24 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <a href="#" class="logo">
-            <picture><source srcset="logo.webp" type="image/webp"><img src="logo.png" alt="Forge Lift Forklifts" class="logo-img logo-img--footer" width="104" height="52" loading="lazy" /></picture>
-          </a>
-          <p>Melbourne's trusted forklift specialists since 2009. Hire, buy, sell and service across Victoria.</p>
-          <p class="footer-url">forgelifts.com.au</p>
+          <span class="logo-chip"><picture><source srcset="logo.webp" type="image/webp"><img src="logo.png" alt="Forge Lift Forklifts" width="104" height="52" loading="lazy" /></picture></span>
+          <p>Melbourne's independent forklift specialists since 2009. Hire, buy, sell and service across Victoria.</p>
         </div>
         <div class="footer-cols">
-          <div class="fcol">
-            <h5>Services</h5>
-            <a href="#services">Forklift Hire</a>
-            <a href="#services">Buy a Forklift</a>
-            <a href="#services">Sell Your Forklift</a>
-            <a href="#services">Servicing &amp; Repairs</a>
-          </div>
-          <div class="fcol">
-            <h5>Fleet</h5>
-            <a href="#fleet">Electric Forklifts</a>
-            <a href="#fleet">LPG Forklifts</a>
-            <a href="#fleet">Diesel Forklifts</a>
-            <a href="#fleet">Reach Trucks</a>
-            <a href="#fleet">Rough Terrain</a>
-          </div>
-          <div class="fcol">
-            <h5>Resources</h5>
-            <a href="blog/forklift-hire-cost-australia.html">Forklift Hire Cost Guide</a>
-            <a href="blog/how-to-choose-a-forklift.html">How to Choose a Forklift</a>
-            <a href="tel:1300000000">1300 FOR LIFT</a>
-            <a href="mailto:info@forgelifts.com.au">info@forgelifts.com.au</a>
-            <a href="#contact">Get a Free Quote</a>
-          </div>
+          <div class="fcol"><h5>Services</h5><a href="#services">Forklift Hire</a><a href="#services">Buy a Forklift</a><a href="#services">Sell Your Forklift</a><a href="#services">Service &amp; Repair</a></div>
+          <div class="fcol"><h5>Fleet</h5><a href="#fleet">Electric</a><a href="#fleet">LPG</a><a href="#fleet">Diesel</a><a href="#fleet">Reach Trucks</a><a href="#fleet">Rough Terrain</a></div>
+          <div class="fcol"><h5>Resources</h5><a href="blog/forklift-hire-cost-australia.html">Forklift Hire Cost Guide</a><a href="blog/how-to-choose-a-forklift.html">How to Choose a Forklift</a><a href="#quote">Get a Free Quote</a></div>
+          <div class="fcol"><h5>Contact</h5><a href="tel:1300000000">1300 FOR LIFT</a><a href="mailto:info@forgelifts.com.au">info@forgelifts.com.au</a><span>Dandenong, VIC</span></div>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2025 Forge Lift Forklifts Pty Ltd &nbsp;&middot;&nbsp; ABN XX XXX XXX XXX &nbsp;&middot;&nbsp; All rights reserved.</p>
-        <div class="footer-links">
-          <a href="#">Privacy</a>
-          <a href="#">Terms</a>
-        </div>
+        <p>&copy; 2026 Forge Lift Forklifts Pty Ltd · ABN XX XXX XXX XXX</p>
+        <div><a href="#">Privacy</a><a href="#">Terms</a></div>
       </div>
     </div>
   </footer>
+
+  <a href="tel:1300000000" class="call-fab" aria-label="Call 1300 FOR LIFT"><svg viewBox="0 0 18 18" fill="none" width="22"><path d="M2 3.5A1.5 1.5 0 013.5 2h.7c.5 0 .95.33 1.1.82l.7 2.4a1.1 1.1 0 01-.26 1.1L4.7 7.3c1.1 2.2 3.2 4.3 5.4 5.4l1.0-1.04a1.1 1.1 0 011.1-.26l2.4.7c.49.15.82.6.82 1.1v.7A1.5 1.5 0 0113.9 15.5C7.3 15.5 2 10.2 2 3.5z" stroke="currentColor" stroke-width="1.7"/></svg></a>
 
   <script src="script.js"></script>
 </body>
