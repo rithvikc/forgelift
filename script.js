@@ -35,7 +35,7 @@ if ('IntersectionObserver' in window) {
   document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
 }
 
-/* ===== FORMS — send to info@forgelifts.com.au via FormSubmit ===== */
+/* ===== FORMS — POST to /api/lead (saved to Blob + emailed via Resend) ===== */
 const successHTML = `
   <div class="form-success">
     <div class="si"><svg viewBox="0 0 24 24" fill="none" width="28"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -43,41 +43,43 @@ const successHTML = `
     <p>We'll be in touch within the hour. For urgent jobs call <a href="tel:1300000000">1300 FOR LIFT</a>.</p>
   </div>`;
 
-function wireForm(form, subject) {
+function wireForm(form, formName) {
   if (!form) return;
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const btn = form.querySelector('button[type="submit"]');
     const orig = btn.innerHTML;
     btn.textContent = 'Sending…';
     btn.disabled = true;
 
-    const payload = { _subject: subject, _captcha: 'false', _template: 'table' };
+    const payload = { form: formName, page: location.pathname };
     new FormData(form).forEach((v, k) => { payload[k] = v; });
 
-    fetch('https://formsubmit.co/ajax/info@forgelifts.com.au', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify(payload),
-    })
-      .then(r => { if (!r.ok) throw new Error('send failed'); return r.json(); })
-      .then(() => { form.innerHTML = successHTML; })
-      .catch(() => {
-        btn.innerHTML = orig;
-        btn.disabled = false;
-        let err = form.querySelector('.form-error');
-        if (!err) {
-          err = document.createElement('p');
-          err.className = 'form-note form-error';
-          err.style.color = '#D42020';
-          btn.after(err);
-        }
-        err.innerHTML = 'Something went wrong. Please call <a href="tel:1300000000">1300 FOR LIFT</a> or email info@forgelifts.com.au.';
+    try {
+      const r = await fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload),
       });
+      const data = await r.json().catch(() => ({}));
+      if (!r.ok || !data.ok) throw new Error(data.error || 'send failed');
+      form.innerHTML = successHTML;
+    } catch (err) {
+      btn.innerHTML = orig;
+      btn.disabled = false;
+      let el = form.querySelector('.form-error');
+      if (!el) {
+        el = document.createElement('p');
+        el.className = 'form-note form-error';
+        el.style.color = '#D42020';
+        btn.after(el);
+      }
+      el.innerHTML = 'Something went wrong. Please call <a href="tel:1300000000">1300 FOR LIFT</a> or email info@forgelifts.com.au.';
+    }
   });
 }
-wireForm(document.querySelector('[data-form="quick"]'), 'Quick Quote — Forge Lift Forklifts');
-wireForm(document.getElementById('quoteForm'), 'New Enquiry — Forge Lift Forklifts');
+wireForm(document.querySelector('[data-form="quick"]'), 'Quick quote');
+wireForm(document.getElementById('quoteForm'), 'Quote request');
 
 /* ===== SMOOTH SCROLL (offset for sticky nav) ===== */
 document.querySelectorAll('a[href^="#"]').forEach(a => {

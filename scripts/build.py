@@ -190,6 +190,7 @@ def big_call():
 def quote_form(h='h3'):
     return f'''<form class="qform reveal" id="quoteForm" data-form="full" data-delay="100">
         <{h} class="qform-title">Free quote request</{h}>
+        <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
         <div class="frow">
           <div class="fg"><label for="name">Name *</label><input type="text" id="name" name="name" placeholder="John Smith" required autocomplete="name" /></div>
           <div class="fg"><label for="company">Company</label><input type="text" id="company" name="company" placeholder="Acme Logistics" autocomplete="organization" /></div>
@@ -564,7 +565,7 @@ def page_legal(kind):
       <p>Forge Lift Forklifts Pty Ltd ("we", "us") respects your privacy. This policy explains what personal information we collect and how we use it, in line with the Australian Privacy Principles.</p>
       <h2>What we collect</h2><ul><li>Details you give us in a quote form, by phone or by email, such as your name, company, phone number, email address, site location and job details.</li><li>Basic technical information your browser sends when you visit the site, such as pages viewed and device type.</li></ul>
       <h2>How we use it</h2><ul><li>To respond to your enquiry and prepare quotes.</li><li>To deliver, service, buy or hire forklifts for you.</li><li>To keep records required by law.</li></ul><p>We do not sell your personal information.</p>
-      <h2>Who we share it with</h2><p>We share information only with service providers who help us run our business, such as our form-handling and email providers, and only for the purposes above. Our website quote forms are processed by FormSubmit, which forwards your enquiry to our inbox.</p>
+      <h2>Who we share it with</h2><p>We share information only with service providers who help us run our business, such as our form-handling and email providers, and only for the purposes above. Website enquiries are stored securely with our hosting provider (Vercel) and delivered to our team by our email provider (Resend).</p>
       <h2>Storage and security</h2><p>We take reasonable steps to protect your information from misuse, loss and unauthorised access.</p>
       <h2>Access and correction</h2><p>You can ask to see or correct the personal information we hold about you by emailing <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
       <h2>Complaints</h2><p>If you have a concern about how we handle your information, email us first. If you are not satisfied, you can contact the Office of the Australian Information Commissioner (oaic.gov.au).</p>'''
