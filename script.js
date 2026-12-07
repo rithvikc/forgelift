@@ -39,7 +39,7 @@ if ('IntersectionObserver' in window) {
 const successHTML = `
   <div class="form-success">
     <div class="si"><svg viewBox="0 0 24 24" fill="none" width="28"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-    <h4>Enquiry sent!</h4>
+    <h3>Enquiry sent!</h3>
     <p>We'll be in touch within the hour. For urgent jobs call <a href="tel:1300000000">1300 FOR LIFT</a>.</p>
   </div>`;
 
@@ -91,3 +91,12 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
     window.scrollTo({ top, behavior: 'smooth' });
   });
 });
+
+/* ===== PRESELECT SERVICE FROM ?service= ===== */
+(() => {
+  const svc = new URLSearchParams(location.search).get('service');
+  const sel = document.getElementById('service');
+  if (!svc || !sel) return;
+  const opt = [...sel.options].find(o => o.text.toLowerCase() === svc.toLowerCase());
+  if (opt) opt.selected = true;
+})();
