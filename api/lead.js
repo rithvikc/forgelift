@@ -3,7 +3,7 @@
 // 1) saves the lead as JSON in the private Vercel Blob store (leads/<site>/<YYYY-MM>/<timestamp>.json)
 // 2) emails it via Resend.
 // Succeeds if either step works, so a lead is never lost to a single failure.
-// Env: BLOB_READ_WRITE_TOKEN, RESEND_API_KEY, LEAD_TO (default leads@impressd.co), LEAD_FROM (sender address),
+// Env: BLOB_READ_WRITE_TOKEN, RESEND_API_KEY, LEAD_TO (default hello@impressd.co), LEAD_FROM (sender address),
 //      HEALTHCHECK_TOKEN (optional, enables the pipeline self-test)
 const crypto = require('crypto');
 
@@ -39,7 +39,7 @@ async function saveBlob(lead) {
 async function sendEmail(lead, { test = false } = {}) {
   const key = process.env.RESEND_API_KEY;
   if (!key) throw new Error('RESEND_API_KEY not set');
-  const to = (process.env.LEAD_TO || 'leads@impressd.co').split(',').map((s) => s.trim()).filter(Boolean);
+  const to = (process.env.LEAD_TO || 'hello@impressd.co').split(',').map((s) => s.trim()).filter(Boolean);
   const from = process.env.LEAD_FROM;
   if (!from) throw new Error('LEAD_FROM not set');
   const who = lead.name || lead.phone || lead.email || 'Website visitor';
